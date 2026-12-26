@@ -71,7 +71,7 @@ The global customer service & client support software market—encompassing HR/P
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.
 
 - **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub Repo stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Open-source LLM app and AI agent platform enabling support teams to embed RAG-powered AI client assistants trained on HR/payroll documentation directly inside support portals.
