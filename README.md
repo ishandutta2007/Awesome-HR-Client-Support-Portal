@@ -203,3 +203,12 @@ Thank you for exploring **Awesome-HR-Client-Support-Portal**! 🙏 If you found 
 - **[n8n (`n8n-io/n8n`)](https://github.com)** for automating ticket enrichment—surfacing live client payroll/HRIS account status inside Chatwoot or Zammad sidebars via webhooks.
 
 - **[Metabase (`metabase/metabase`)](https://github.com)** for building client support analytics dashboards tracking first-response time, SLA compliance, ticket backlog, and CSAT scores by client account.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-HR-Client-Support-Portal&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-HR-Client-Support-Portal_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-HR-Client-Support-Portal_growth.svg">
+  </picture>
+</a>
